@@ -19,7 +19,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   It is mutually exclusive with `ldk.macaroon`. The debug output and the
   serialized configuration no longer contain the macaroon.
 - bitCaster fork only: a `[patch.crates-io]` section builds the crate against
-  the bitCaster CDK fork `1fb21ebc`. Remove it before an upstream pull request.
+  the bitCaster CDK fork `9e347ce0`. Remove it before an upstream pull request.
   It also replaces `libsqlite3-sys`, which only the test builds link, with the
   copy that has the SQLite WAL correction.
 - The release build has `panic = "abort"`. A panic ends the process, so that no
