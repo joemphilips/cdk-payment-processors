@@ -19,7 +19,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   It is mutually exclusive with `ldk.macaroon`. The debug output and the
   serialized configuration no longer contain the macaroon.
 - bitCaster fork only: a `[patch.crates-io]` section builds the crate against
-  the bitCaster CDK fork `9e347ce0`. Remove it before an upstream pull request.
+  the bitCaster CDK fork `a03c6a12`. Remove it before an upstream pull request.
   It also replaces `libsqlite3-sys`, which only the test builds link, with the
   copy that has the SQLite WAL correction.
 - The release build has `panic = "abort"`. A panic ends the process, so that no
@@ -31,6 +31,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Updated LDK Server to `38807b8`. It sets `TCP_NODELAY` on its gRPC
   connections, its node refuses each splice that a counterparty starts, and it
   locks `url` 2.5.9. The client and the protocol do not change.
+- Updated LDK Server to `f5ba094`. It locks `tokio` 1.51.6, `ctutils` 0.4.8,
+  `electrum-client` 0.25.2, `futures` 0.3.34 and `hyper` 1.9.0. The client and
+  the protocol do not change.
+- The CDK fork `a03c6a12` makes `jsonwebtoken` optional and drops `paste` and
+  `cbor-diag`. The processor build no longer contains `jsonwebtoken`, `rsa`,
+  `crypto-bigint`, `curve25519-dalek`, `paste` or `chrono`.
 - Updated locked dependencies to releases with security fixes: `rustls`
   0.23.46, `rustls-webpki` 0.103.16, `tokio` 1.53.3, `url` 2.5.9 with
   `form_urlencoded` 1.2.3, and `webpki-roots` 1.0.10.

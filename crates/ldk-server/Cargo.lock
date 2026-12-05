@@ -453,10 +453,9 @@ dependencies = [
 [[package]]
 name = "cashu"
 version = "0.18.2"
-source = "git+https://github.com/joemphilips/cdk?rev=9e347ce07cb55cd0434138f492467385354705a4#9e347ce07cb55cd0434138f492467385354705a4"
+source = "git+https://github.com/joemphilips/cdk?rev=a03c6a1206acd7cce2f2280dea24048a80d65b77#a03c6a1206acd7cce2f2280dea24048a80d65b77"
 dependencies = [
  "bitcoin",
- "cbor-diag",
  "ciborium",
  "lightning",
  "lightning-invoice",
@@ -475,25 +474,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "cbor-diag"
-version = "0.1.12"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "dc245b6ecd09b23901a4fbad1ad975701fd5061ceaef6afa93a2d70605a64429"
-dependencies = [
- "bs58",
- "chrono",
- "data-encoding",
- "half",
- "nom",
- "num-bigint",
- "num-rational",
- "num-traits",
- "separator",
- "url",
- "uuid",
-]
-
-[[package]]
 name = "cc"
 version = "1.4.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -506,7 +486,7 @@ dependencies = [
 [[package]]
 name = "cdk"
 version = "0.18.2"
-source = "git+https://github.com/joemphilips/cdk?rev=9e347ce07cb55cd0434138f492467385354705a4#9e347ce07cb55cd0434138f492467385354705a4"
+source = "git+https://github.com/joemphilips/cdk?rev=a03c6a1206acd7cce2f2280dea24048a80d65b77#a03c6a1206acd7cce2f2280dea24048a80d65b77"
 dependencies = [
  "anyhow",
  "arc-swap",
@@ -538,7 +518,7 @@ dependencies = [
 [[package]]
 name = "cdk-axum"
 version = "0.18.2"
-source = "git+https://github.com/joemphilips/cdk?rev=9e347ce07cb55cd0434138f492467385354705a4#9e347ce07cb55cd0434138f492467385354705a4"
+source = "git+https://github.com/joemphilips/cdk?rev=a03c6a1206acd7cce2f2280dea24048a80d65b77#a03c6a1206acd7cce2f2280dea24048a80d65b77"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -549,7 +529,6 @@ dependencies = [
  "futures",
  "mime",
  "moka",
- "paste",
  "serde",
  "serde_json",
  "sha2 0.11.0",
@@ -562,7 +541,7 @@ dependencies = [
 [[package]]
 name = "cdk-common"
 version = "0.18.2"
-source = "git+https://github.com/joemphilips/cdk?rev=9e347ce07cb55cd0434138f492467385354705a4#9e347ce07cb55cd0434138f492467385354705a4"
+source = "git+https://github.com/joemphilips/cdk?rev=a03c6a1206acd7cce2f2280dea24048a80d65b77#a03c6a1206acd7cce2f2280dea24048a80d65b77"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -576,7 +555,6 @@ dependencies = [
  "lightning",
  "lightning-invoice",
  "parking_lot",
- "paste",
  "serde",
  "serde_json",
  "thiserror",
@@ -593,7 +571,7 @@ dependencies = [
 [[package]]
 name = "cdk-http-client"
 version = "0.18.2"
-source = "git+https://github.com/joemphilips/cdk?rev=9e347ce07cb55cd0434138f492467385354705a4#9e347ce07cb55cd0434138f492467385354705a4"
+source = "git+https://github.com/joemphilips/cdk?rev=a03c6a1206acd7cce2f2280dea24048a80d65b77#a03c6a1206acd7cce2f2280dea24048a80d65b77"
 dependencies = [
  "async-trait",
  "bitreq",
@@ -620,7 +598,7 @@ dependencies = [
 [[package]]
 name = "cdk-payment-processor"
 version = "0.18.2"
-source = "git+https://github.com/joemphilips/cdk?rev=9e347ce07cb55cd0434138f492467385354705a4#9e347ce07cb55cd0434138f492467385354705a4"
+source = "git+https://github.com/joemphilips/cdk?rev=a03c6a1206acd7cce2f2280dea24048a80d65b77#a03c6a1206acd7cce2f2280dea24048a80d65b77"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -676,7 +654,7 @@ dependencies = [
 [[package]]
 name = "cdk-signatory"
 version = "0.18.2"
-source = "git+https://github.com/joemphilips/cdk?rev=9e347ce07cb55cd0434138f492467385354705a4#9e347ce07cb55cd0434138f492467385354705a4"
+source = "git+https://github.com/joemphilips/cdk?rev=a03c6a1206acd7cce2f2280dea24048a80d65b77#a03c6a1206acd7cce2f2280dea24048a80d65b77"
 dependencies = [
  "anyhow",
  "arc-swap",
@@ -702,7 +680,7 @@ dependencies = [
 [[package]]
 name = "cdk-sql-common"
 version = "0.18.2"
-source = "git+https://github.com/joemphilips/cdk?rev=9e347ce07cb55cd0434138f492467385354705a4#9e347ce07cb55cd0434138f492467385354705a4"
+source = "git+https://github.com/joemphilips/cdk?rev=a03c6a1206acd7cce2f2280dea24048a80d65b77#a03c6a1206acd7cce2f2280dea24048a80d65b77"
 dependencies = [
  "async-trait",
  "bitcoin",
@@ -718,7 +696,7 @@ dependencies = [
 [[package]]
 name = "cdk-sqlite"
 version = "0.18.2"
-source = "git+https://github.com/joemphilips/cdk?rev=9e347ce07cb55cd0434138f492467385354705a4#9e347ce07cb55cd0434138f492467385354705a4"
+source = "git+https://github.com/joemphilips/cdk?rev=a03c6a1206acd7cce2f2280dea24048a80d65b77#a03c6a1206acd7cce2f2280dea24048a80d65b77"
 dependencies = [
  "async-trait",
  "cdk-common",
@@ -2121,7 +2099,7 @@ dependencies = [
 [[package]]
 name = "ldk-server-client"
 version = "0.1.0"
-source = "git+https://github.com/joemphilips/ldk-server?rev=38807b87c26910d0034098af0175ebb9db03ae15#38807b87c26910d0034098af0175ebb9db03ae15"
+source = "git+https://github.com/joemphilips/ldk-server?rev=f5ba0942cd67be091776877c1c36eebb37aaefd1#f5ba0942cd67be091776877c1c36eebb37aaefd1"
 dependencies = [
  "hyper",
  "ldk-server-grpc",
@@ -2133,7 +2111,7 @@ dependencies = [
 [[package]]
 name = "ldk-server-grpc"
 version = "0.1.0"
-source = "git+https://github.com/joemphilips/ldk-server?rev=38807b87c26910d0034098af0175ebb9db03ae15#38807b87c26910d0034098af0175ebb9db03ae15"
+source = "git+https://github.com/joemphilips/ldk-server?rev=f5ba0942cd67be091776877c1c36eebb37aaefd1#f5ba0942cd67be091776877c1c36eebb37aaefd1"
 dependencies = [
  "bytes",
  "http",
@@ -2146,7 +2124,7 @@ dependencies = [
 [[package]]
 name = "ldk-server-macaroons"
 version = "0.1.0"
-source = "git+https://github.com/joemphilips/ldk-server?rev=38807b87c26910d0034098af0175ebb9db03ae15#38807b87c26910d0034098af0175ebb9db03ae15"
+source = "git+https://github.com/joemphilips/ldk-server?rev=f5ba0942cd67be091776877c1c36eebb37aaefd1#f5ba0942cd67be091776877c1c36eebb37aaefd1"
 dependencies = [
  "bitcoin_hashes 0.14.101",
  "hex-conservative 0.2.2",
@@ -2167,7 +2145,7 @@ checksum = "b6d2cec3eae94f9f509c767b45932f1ada8350c4bdb85af2fcab4a3c14807981"
 [[package]]
 name = "libsqlite3-sys"
 version = "0.28.0"
-source = "git+https://github.com/joemphilips/cdk?rev=9e347ce07cb55cd0434138f492467385354705a4#9e347ce07cb55cd0434138f492467385354705a4"
+source = "git+https://github.com/joemphilips/cdk?rev=a03c6a1206acd7cce2f2280dea24048a80d65b77#a03c6a1206acd7cce2f2280dea24048a80d65b77"
 dependencies = [
  "cc",
  "pkg-config",
@@ -2297,12 +2275,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c12b4033ffaa92fbf9df03df38d19324f52bad130dd223f811734a8006dd2d69"
 
 [[package]]
-name = "minimal-lexical"
-version = "0.2.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "68354c5c6bd36d73ff3feceb05efa59b6acb7626617f4962be322a825e61f79a"
-
-[[package]]
 name = "miniz_oxide"
 version = "0.8.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2363,16 +2335,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e5ce46fe64a9d73be07dcbe690a38ce1b293be448fd8ce1e6c1b8062c9f72c6a"
 
 [[package]]
-name = "nom"
-version = "7.1.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d273983c5a657a70a3e8f2a01329822f3b8c8172b73826411a55751e404a0a4a"
-dependencies = [
- "memchr",
- "minimal-lexical",
-]
-
-[[package]]
 name = "nu-ansi-term"
 version = "0.50.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2428,17 +2390,6 @@ version = "0.1.46"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c92800bd69a1eac91786bcfe9da64a897eb72911b8dc3095decbd07429e8048b"
 dependencies = [
- "num-integer",
- "num-traits",
-]
-
-[[package]]
-name = "num-rational"
-version = "0.4.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f83d14da390562dca69fc84082e73e548e1ad308d24accdedd2720017cb37824"
-dependencies = [
- "num-bigint",
  "num-integer",
  "num-traits",
 ]
@@ -2523,12 +2474,6 @@ dependencies = [
  "smallvec",
  "windows-link",
 ]
-
-[[package]]
-name = "paste"
-version = "1.0.15"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "57c0d7b74b563b49d38dae00a0c37d4d6de9b432382b2892f0574ddcae73fd0a"
 
 [[package]]
 name = "pear"
@@ -3426,12 +3371,6 @@ name = "semver"
 version = "1.0.28"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8a7852d02fc848982e0c167ef163aaff9cd91dc640ba85e263cb1ce46fae51cd"
-
-[[package]]
-name = "separator"
-version = "0.4.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f97841a747eef040fcd2e7b3b9a220a7205926e60488e673d9e4926d27772ce5"
 
 [[package]]
 name = "serde"
