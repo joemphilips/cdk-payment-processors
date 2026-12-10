@@ -453,7 +453,7 @@ dependencies = [
 [[package]]
 name = "cashu"
 version = "0.18.2"
-source = "git+https://github.com/joemphilips/cdk?rev=a03c6a1206acd7cce2f2280dea24048a80d65b77#a03c6a1206acd7cce2f2280dea24048a80d65b77"
+source = "git+https://github.com/joemphilips/cdk?rev=792225a7d99bb5af1fcf06601ea8e42e90bb0377#792225a7d99bb5af1fcf06601ea8e42e90bb0377"
 dependencies = [
  "bitcoin",
  "ciborium",
@@ -486,7 +486,7 @@ dependencies = [
 [[package]]
 name = "cdk"
 version = "0.18.2"
-source = "git+https://github.com/joemphilips/cdk?rev=a03c6a1206acd7cce2f2280dea24048a80d65b77#a03c6a1206acd7cce2f2280dea24048a80d65b77"
+source = "git+https://github.com/joemphilips/cdk?rev=792225a7d99bb5af1fcf06601ea8e42e90bb0377#792225a7d99bb5af1fcf06601ea8e42e90bb0377"
 dependencies = [
  "anyhow",
  "arc-swap",
@@ -518,7 +518,7 @@ dependencies = [
 [[package]]
 name = "cdk-axum"
 version = "0.18.2"
-source = "git+https://github.com/joemphilips/cdk?rev=a03c6a1206acd7cce2f2280dea24048a80d65b77#a03c6a1206acd7cce2f2280dea24048a80d65b77"
+source = "git+https://github.com/joemphilips/cdk?rev=792225a7d99bb5af1fcf06601ea8e42e90bb0377#792225a7d99bb5af1fcf06601ea8e42e90bb0377"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -541,7 +541,7 @@ dependencies = [
 [[package]]
 name = "cdk-common"
 version = "0.18.2"
-source = "git+https://github.com/joemphilips/cdk?rev=a03c6a1206acd7cce2f2280dea24048a80d65b77#a03c6a1206acd7cce2f2280dea24048a80d65b77"
+source = "git+https://github.com/joemphilips/cdk?rev=792225a7d99bb5af1fcf06601ea8e42e90bb0377#792225a7d99bb5af1fcf06601ea8e42e90bb0377"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -571,7 +571,7 @@ dependencies = [
 [[package]]
 name = "cdk-http-client"
 version = "0.18.2"
-source = "git+https://github.com/joemphilips/cdk?rev=a03c6a1206acd7cce2f2280dea24048a80d65b77#a03c6a1206acd7cce2f2280dea24048a80d65b77"
+source = "git+https://github.com/joemphilips/cdk?rev=792225a7d99bb5af1fcf06601ea8e42e90bb0377#792225a7d99bb5af1fcf06601ea8e42e90bb0377"
 dependencies = [
  "async-trait",
  "bitreq",
@@ -598,7 +598,7 @@ dependencies = [
 [[package]]
 name = "cdk-payment-processor"
 version = "0.18.2"
-source = "git+https://github.com/joemphilips/cdk?rev=a03c6a1206acd7cce2f2280dea24048a80d65b77#a03c6a1206acd7cce2f2280dea24048a80d65b77"
+source = "git+https://github.com/joemphilips/cdk?rev=792225a7d99bb5af1fcf06601ea8e42e90bb0377#792225a7d99bb5af1fcf06601ea8e42e90bb0377"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -654,7 +654,7 @@ dependencies = [
 [[package]]
 name = "cdk-signatory"
 version = "0.18.2"
-source = "git+https://github.com/joemphilips/cdk?rev=a03c6a1206acd7cce2f2280dea24048a80d65b77#a03c6a1206acd7cce2f2280dea24048a80d65b77"
+source = "git+https://github.com/joemphilips/cdk?rev=792225a7d99bb5af1fcf06601ea8e42e90bb0377#792225a7d99bb5af1fcf06601ea8e42e90bb0377"
 dependencies = [
  "anyhow",
  "arc-swap",
@@ -680,7 +680,7 @@ dependencies = [
 [[package]]
 name = "cdk-sql-common"
 version = "0.18.2"
-source = "git+https://github.com/joemphilips/cdk?rev=a03c6a1206acd7cce2f2280dea24048a80d65b77#a03c6a1206acd7cce2f2280dea24048a80d65b77"
+source = "git+https://github.com/joemphilips/cdk?rev=792225a7d99bb5af1fcf06601ea8e42e90bb0377#792225a7d99bb5af1fcf06601ea8e42e90bb0377"
 dependencies = [
  "async-trait",
  "bitcoin",
@@ -696,7 +696,7 @@ dependencies = [
 [[package]]
 name = "cdk-sqlite"
 version = "0.18.2"
-source = "git+https://github.com/joemphilips/cdk?rev=a03c6a1206acd7cce2f2280dea24048a80d65b77#a03c6a1206acd7cce2f2280dea24048a80d65b77"
+source = "git+https://github.com/joemphilips/cdk?rev=792225a7d99bb5af1fcf06601ea8e42e90bb0377#792225a7d99bb5af1fcf06601ea8e42e90bb0377"
 dependencies = [
  "async-trait",
  "cdk-common",
@@ -2145,7 +2145,7 @@ checksum = "b6d2cec3eae94f9f509c767b45932f1ada8350c4bdb85af2fcab4a3c14807981"
 [[package]]
 name = "libsqlite3-sys"
 version = "0.28.0"
-source = "git+https://github.com/joemphilips/cdk?rev=a03c6a1206acd7cce2f2280dea24048a80d65b77#a03c6a1206acd7cce2f2280dea24048a80d65b77"
+source = "git+https://github.com/joemphilips/cdk?rev=792225a7d99bb5af1fcf06601ea8e42e90bb0377#792225a7d99bb5af1fcf06601ea8e42e90bb0377"
 dependencies = [
  "cc",
  "pkg-config",
@@ -3414,9 +3414,9 @@ dependencies = [
 
 [[package]]
 name = "serde_json"
-version = "1.0.151"
+version = "1.0.157"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c841b55ecdae098c80dcae9cf767f6f8a0c2cdb3416bbef72181df4d0fe73f14"
+checksum = "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
 dependencies = [
  "itoa",
  "memchr",
