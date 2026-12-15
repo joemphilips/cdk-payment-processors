@@ -34,7 +34,7 @@ tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
 # ldk-server deps
 
 bitcoin = { version = "0.32.2", features = ["base64", "serde", "rand", "rand-std"] }
-ldk-server-client = { git = "https://github.com/joemphilips/ldk-server", rev = "c5f58eb6ce3a9ac1dd32c9b789cf279fcb320b44", default-features = false }
+ldk-server-client = { git = "https://github.com/joemphilips/ldk-server", rev = "1aa2e150a3947453198cbb1a927256635b4095c5", default-features = false }
 lightning = { version = "0.2.0", default-features = false, features = ["std"] }
 tokio-util = "0.7"
 

@@ -2099,7 +2099,7 @@ dependencies = [
 [[package]]
 name = "ldk-server-client"
 version = "0.1.0"
-source = "git+https://github.com/joemphilips/ldk-server?rev=c5f58eb6ce3a9ac1dd32c9b789cf279fcb320b44#c5f58eb6ce3a9ac1dd32c9b789cf279fcb320b44"
+source = "git+https://github.com/joemphilips/ldk-server?rev=1aa2e150a3947453198cbb1a927256635b4095c5#1aa2e150a3947453198cbb1a927256635b4095c5"
 dependencies = [
  "hyper",
  "ldk-server-grpc",
@@ -2111,7 +2111,7 @@ dependencies = [
 [[package]]
 name = "ldk-server-grpc"
 version = "0.1.0"
-source = "git+https://github.com/joemphilips/ldk-server?rev=c5f58eb6ce3a9ac1dd32c9b789cf279fcb320b44#c5f58eb6ce3a9ac1dd32c9b789cf279fcb320b44"
+source = "git+https://github.com/joemphilips/ldk-server?rev=1aa2e150a3947453198cbb1a927256635b4095c5#1aa2e150a3947453198cbb1a927256635b4095c5"
 dependencies = [
  "bytes",
  "http",
@@ -2124,7 +2124,7 @@ dependencies = [
 [[package]]
 name = "ldk-server-macaroons"
 version = "0.1.0"
-source = "git+https://github.com/joemphilips/ldk-server?rev=c5f58eb6ce3a9ac1dd32c9b789cf279fcb320b44#c5f58eb6ce3a9ac1dd32c9b789cf279fcb320b44"
+source = "git+https://github.com/joemphilips/ldk-server?rev=1aa2e150a3947453198cbb1a927256635b4095c5#1aa2e150a3947453198cbb1a927256635b4095c5"
 dependencies = [
  "bitcoin_hashes 0.14.101",
  "hex-conservative 0.2.2",
