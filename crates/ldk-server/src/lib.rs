@@ -17,8 +17,8 @@ mod tests {
         assert!(
             packages[0].contains(
                 "source = \"git+https://github.com/joemphilips/cdk?\
-                 rev=6516be285e11fde371b5f42a281970f98d1bc259#\
-                 6516be285e11fde371b5f42a281970f98d1bc259\""
+                 rev=d812e73e39ce3aba4df9d621672d402ea4e073fe#\
+                 d812e73e39ce3aba4df9d621672d402ea4e073fe\""
             ),
             "{}",
             packages[0]
