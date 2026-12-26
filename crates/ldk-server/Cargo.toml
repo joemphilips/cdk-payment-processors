@@ -61,15 +61,15 @@ required-features = ["regtest-tests"]
 # processor speaks to the cdk-mintd of that fork. Remove this section before an
 # upstream pull request.
 [patch.crates-io]
-cashu = { git = "https://github.com/joemphilips/cdk", rev = "d812e73e39ce3aba4df9d621672d402ea4e073fe" }
-cdk = { git = "https://github.com/joemphilips/cdk", rev = "d812e73e39ce3aba4df9d621672d402ea4e073fe" }
-cdk-axum = { git = "https://github.com/joemphilips/cdk", rev = "d812e73e39ce3aba4df9d621672d402ea4e073fe" }
-cdk-common = { git = "https://github.com/joemphilips/cdk", rev = "d812e73e39ce3aba4df9d621672d402ea4e073fe" }
-cdk-http-client = { git = "https://github.com/joemphilips/cdk", rev = "d812e73e39ce3aba4df9d621672d402ea4e073fe" }
-cdk-payment-processor = { git = "https://github.com/joemphilips/cdk", rev = "d812e73e39ce3aba4df9d621672d402ea4e073fe" }
-cdk-signatory = { git = "https://github.com/joemphilips/cdk", rev = "d812e73e39ce3aba4df9d621672d402ea4e073fe" }
-cdk-sql-common = { git = "https://github.com/joemphilips/cdk", rev = "d812e73e39ce3aba4df9d621672d402ea4e073fe" }
-cdk-sqlite = { git = "https://github.com/joemphilips/cdk", rev = "d812e73e39ce3aba4df9d621672d402ea4e073fe" }
+cashu = { git = "https://github.com/joemphilips/cdk", rev = "44e962cf3a723aa889997642452cac4c97759bbd" }
+cdk = { git = "https://github.com/joemphilips/cdk", rev = "44e962cf3a723aa889997642452cac4c97759bbd" }
+cdk-axum = { git = "https://github.com/joemphilips/cdk", rev = "44e962cf3a723aa889997642452cac4c97759bbd" }
+cdk-common = { git = "https://github.com/joemphilips/cdk", rev = "44e962cf3a723aa889997642452cac4c97759bbd" }
+cdk-http-client = { git = "https://github.com/joemphilips/cdk", rev = "44e962cf3a723aa889997642452cac4c97759bbd" }
+cdk-payment-processor = { git = "https://github.com/joemphilips/cdk", rev = "44e962cf3a723aa889997642452cac4c97759bbd" }
+cdk-signatory = { git = "https://github.com/joemphilips/cdk", rev = "44e962cf3a723aa889997642452cac4c97759bbd" }
+cdk-sql-common = { git = "https://github.com/joemphilips/cdk", rev = "44e962cf3a723aa889997642452cac4c97759bbd" }
+cdk-sqlite = { git = "https://github.com/joemphilips/cdk", rev = "44e962cf3a723aa889997642452cac4c97759bbd" }
 # The SQLite WAL correction of that fork (RUSTSEC-2026-0459). Only the test
 # builds (`regtest-tests`) link SQLite.
-libsqlite3-sys = { git = "https://github.com/joemphilips/cdk", rev = "d812e73e39ce3aba4df9d621672d402ea4e073fe" }
+libsqlite3-sys = { git = "https://github.com/joemphilips/cdk", rev = "44e962cf3a723aa889997642452cac4c97759bbd" }
